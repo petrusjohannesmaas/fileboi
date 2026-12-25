@@ -1,0 +1,28 @@
+---
+source: tests/render.rs
+expression: tool.screen()
+---
+" /tmp/work                                                                      "
+" work/    │ docs/                │  Shopping                                    "
+"          │ notes.md             │  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ "
+"          │ table.md             │                                              "
+"          │                      │  Things to buy this week, in order.          "
+"          │                      │                                              "
+"          │                      │  • milk                                      "
+"          │                      │  • bread and something with a name long      "
+"          │                      │    enough to wrap onto a second line         "
+"          │                      │    ◦ rye                                     "
+"          │                      │  [x] coffee                                  "
+"          │                      │                                              "
+"          │                      │  ▌ Note                                      "
+"          │                      │  ▌ The shop closes at 18:00.                 "
+"          │                      │                                              "
+"          │                      │      fn main() {}                            "
+"          │                      │                                              "
+"          │                      │                                              "
+"          │                      │                                              "
+"          │                      │                                              "
+"          │                      │                                              "
+"          │                      │                                              "
+" 2/3  220 B                                                                     "
+" ↑↓/jk move  ←→/hl open  / filter  . hidden  t tables  e edit  ? help  q quit   "

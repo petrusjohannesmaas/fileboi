@@ -1,0 +1,28 @@
+---
+source: tests/render.rs
+expression: tool.screen()
+---
+" /tmp/work/table.md                                                             "
+"  Servers                                                                       "
+"  ───────────────────────────────────────────────────────────────────────────── "
+"                                                                                "
+"  ┌──────┬──────┬─────────────────────────────────────────────────────────────┐ "
+"  │ Name │ Port │ What it does                                                │ "
+"  ├──────┼──────┼─────────────────────────────────────────────────────────────┤ "
+"  │ web  │ 8115 │ Serves the site and is described here with far too many     │ "
+"  │      │      │ words to fit on one line of a terminal, up to the very last │ "
+"  │      │      │ words                                                       │ "
+"  ├──────┼──────┼─────────────────────────────────────────────────────────────┤ "
+"  │ db   │ 5432 │ ✅ Postgres                                                 │ " Hidden by multi-width symbols: [(19, " ")]
+"  ├──────┼──────┼─────────────────────────────────────────────────────────────┤ "
+"  │ 日本 │    1 │ Wide characters                                             │ " Hidden by multi-width symbols: [(5, " "), (7, " ")]
+"  └──────┴──────┴─────────────────────────────────────────────────────────────┘ "
+"                                                                                "
+"  After the table.                                                              "
+"                                                                                "
+"                                                                                "
+"                                                                                "
+"                                                                                "
+"                                                                                "
+" 299 B                                                                          "
+" ↑↓/jk scroll  Space/b page  g/G ends  t tables  e edit  ? help  q close        "
